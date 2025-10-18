@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="user_input_padding">16dp</dimen>
+    <dimen name="user_input_spacing">10dp</dimen>
+    <dimen name="echo_item_spacing">20dp</dimen>
+</resources>
